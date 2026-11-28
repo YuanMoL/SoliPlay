@@ -5,12 +5,4 @@ namespace SPPlugin {
 	FreeObjectPlugin::FreeObjectPlugin(PluginMeta meta) : ObjectPlugin(meta) {
 
 	}
-
-	void FreeObjectPlugin::hookObjectLoad(void) {
-		return;
-	}
-
-	void FreeObjectPlugin::hookObjectUnload(void) {
-		return;
-	}
 }

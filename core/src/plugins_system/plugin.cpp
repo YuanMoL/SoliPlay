@@ -18,8 +18,6 @@ namespace SPPlugin {
 		try {
 			handle_ = std::make_unique<PluginHandle>(SPTool::PathtoChar(pAbsolutePath));
 			SPLog::trace(std::format("Load Plugin {} Success!", meta_.name));
-
-			hookLoad();
 		}
 		catch (const std::exception& e) {
 			throw std::runtime_error(std::format("Plugin {0} Initialize Failed! Cause: {1}",meta_.name,e.what()));
@@ -28,7 +26,6 @@ namespace SPPlugin {
 
 	void Plugin::unloadPlugin(void) {
 		if (!handle_) return;
-		hookUnload();
 
 		handle_.reset();
 		SPLog::trace(std::format("Unload Plugin {}!", meta_.name));

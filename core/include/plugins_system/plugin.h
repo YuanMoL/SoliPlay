@@ -38,10 +38,6 @@ namespace SPPlugin {
 
 		// 获取函数地址
 		void* getFuncAddress(const std::string& strFuncName);
-	protected:
-		// 来自子类的钩子函数
-		virtual void hookLoad(void) = 0;
-		virtual void hookUnload(void) = 0;
 	private:
 		PluginMeta meta_;
 		std::unique_ptr<PluginHandle> handle_ = nullptr;

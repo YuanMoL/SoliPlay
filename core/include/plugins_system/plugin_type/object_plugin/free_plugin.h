@@ -6,8 +6,6 @@ namespace SPPlugin {
 	public:
 		FreeObjectPlugin(PluginMeta meta);
 		~FreeObjectPlugin() = default;
-	protected:
-		void hookObjectLoad(void) override;
-		void hookObjectUnload(void) override;
+
 	};
 }
