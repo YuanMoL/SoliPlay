@@ -1,12 +1,12 @@
 #include <iostream>
 #include <log_system.h>
 #include <file_system/work_path.h>
-#include <plugins_system/plugin_handle.h>
+#include <plugin_system/plugin_handle.h>
 #include <iplugin_struct.h>
 #include <file_system/library.h>
-#include <plugins_system/plugin_manager.h>
-#include <plugins_system/host_api/host_api.h>
-#include <plugins_system/plugin_type/object_plugin/free_plugin.h>
+#include <plugin_system/plugin_manager.h>
+#include <plugin_system/host_api/host_api.h>
+#include <plugin_system/plugin_type/object_plugin/free_plugin.h>
 
 void initSystem(void) {
 	SPLog::initLogSystem(SPLog::Level::trace);

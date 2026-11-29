@@ -1,4 +1,4 @@
-#include <plugins_system/host_api/host_api_log.h>
+#include <plugin_system/host_api/host_api_log.h>
 #include <log_system.h>
 
 // [O] 已完成实机可行性测试

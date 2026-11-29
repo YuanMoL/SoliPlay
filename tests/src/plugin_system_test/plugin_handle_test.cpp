@@ -1,6 +1,6 @@
 #include "pch.h"
-#include <plugins_system/plugin_handle.h>
-#include "..\..\..\core\src\plugins_system\plugin_handle.cpp"
+#include <plugin_system/plugin_handle.h>
+#include "..\..\..\core\src\plugin_system\plugin_handle.cpp"
 
 /*
 PluginHandle 单元测试

@@ -1,5 +1,5 @@
-#include <plugins_system/host_api/host_api.h>
-#include <plugins_system/host_api/host_api_log.h>
+#include <plugin_system/host_api/host_api.h>
+#include <plugin_system/host_api/host_api_log.h>
 
 // [O] 已完成实机可行性测试
 

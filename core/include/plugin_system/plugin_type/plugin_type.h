@@ -1,5 +1,5 @@
 #pragma once
-#include <plugins_system/plugin.h>
+#include <plugin_system/plugin.h>
 #include <iplugin_struct.h>
 
 #include <mutex>

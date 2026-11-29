@@ -1,5 +1,5 @@
 #pragma once
-#include <plugins_system/plugin_type/plugin_type.h>
+#include <plugin_system/plugin_type/plugin_type.h>
 
 namespace SPPlugin {
 	class FreeObjectPlugin : public ObjectPlugin {

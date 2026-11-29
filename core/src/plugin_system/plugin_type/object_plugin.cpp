@@ -1,5 +1,5 @@
-#include <plugins_system/plugin_type/plugin_type.h>
-#include <plugins_system/host_api/host_api.h>
+#include <plugin_system/plugin_type/plugin_type.h>
+#include <plugin_system/host_api/host_api.h>
 #include <log_system.h>
 
 namespace SPPlugin {

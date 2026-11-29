@@ -1,12 +1,12 @@
 #pragma once
 #include <iplugin_struct.h>
-#include <plugins_system/host_api/host_api.h>
+#include <plugin_system/host_api/host_api.h>
 #include <string>
 #include <vector>
 #include <unordered_map>
 #include <memory>
 
-#include <plugins_system/plugin.h>
+#include <plugin_system/plugin.h>
 
 namespace SPPlugin {
 	// 插件管理器

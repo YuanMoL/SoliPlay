@@ -1,5 +1,5 @@
-#include <plugins_system/plugin_manager.h>
-#include <plugins_system/plugin_type/object_plugin/free_plugin.h>
+#include <plugin_system/plugin_manager.h>
+#include <plugin_system/plugin_type/object_plugin/free_plugin.h>
 #include <log_system.h>
 #include <tool_functions/path_tools.h>
 #include <file_system/library.h>

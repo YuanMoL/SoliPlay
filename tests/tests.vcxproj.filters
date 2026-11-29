@@ -2,7 +2,7 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <ClCompile Include="pch.cpp" />
-    <ClCompile Include="src\plugins_system_test\plugin_handle_test.cpp">
+    <ClCompile Include="src\plugin_system_test\plugin_handle_test.cpp">
       <Filter>Source Files\Plugins System Test</Filter>
     </ClCompile>
     <ClCompile Include="..\core\src\tool_functions\string_tools.cpp">

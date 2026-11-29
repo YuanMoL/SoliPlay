@@ -13,15 +13,6 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
     </Filter>
-    <Filter Include="Header Files\Plugins System">
-      <UniqueIdentifier>{fdfbe924-68e4-4c32-9fa8-4d23bf242cf9}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Source Files\Plugins System">
-      <UniqueIdentifier>{b22814ef-be4d-4ad5-a759-216cf44cb78c}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Header Files\Plugins System\Plugins SDK">
-      <UniqueIdentifier>{a72f3d83-35aa-4d4b-b605-d6922589c0d8}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Header Files\File System">
       <UniqueIdentifier>{70d1ad15-0eea-474b-aee7-09958771ea3c}</UniqueIdentifier>
     </Filter>
@@ -34,40 +25,49 @@
     <Filter Include="Source Files\Tool Functions">
       <UniqueIdentifier>{6e362edc-2566-46d4-905f-ceb7b5f904ac}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\Plugins System\Plugin Type">
-      <UniqueIdentifier>{70bddf76-ec6d-4909-81a5-ae2b8ddec9cc}</UniqueIdentifier>
+    <Filter Include="Header Files\Plugin System">
+      <UniqueIdentifier>{fdfbe924-68e4-4c32-9fa8-4d23bf242cf9}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\Plugins System\Host API">
-      <UniqueIdentifier>{a78348b8-b25d-4d91-a572-1e95864bed11}</UniqueIdentifier>
+    <Filter Include="Header Files\Plugin System\Plugins SDK">
+      <UniqueIdentifier>{a72f3d83-35aa-4d4b-b605-d6922589c0d8}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\Plugins System\Host API">
+    <Filter Include="Header Files\Plugin System\Host API">
       <UniqueIdentifier>{f29036c6-2f36-49a9-95ea-d503c2b0f7f8}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\Plugins System\Plugin Type">
+    <Filter Include="Header Files\Plugin System\Plugin Type">
       <UniqueIdentifier>{b8adc062-bc49-4454-aee4-41c63bbc934b}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\Plugins System\Plugin Type\Object Plugin">
+    <Filter Include="Header Files\Plugin System\Plugin Type\Object Plugin">
       <UniqueIdentifier>{08dbdb73-5209-43e7-accc-4658e730006c}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\Plugins System\Plugin Type\Object Plugin">
+    <Filter Include="Source Files\Plugin System">
+      <UniqueIdentifier>{b22814ef-be4d-4ad5-a759-216cf44cb78c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Plugin System\Plugin Type">
+      <UniqueIdentifier>{70bddf76-ec6d-4909-81a5-ae2b8ddec9cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Plugin System\Plugin Type\Object Plugin">
       <UniqueIdentifier>{f32c0811-bbb8-4be6-995b-c00d85202ac2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Plugin System\Host API">
+      <UniqueIdentifier>{a78348b8-b25d-4d91-a572-1e95864bed11}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\core\src\plugins_system\plugin_handle.cpp">
-      <Filter>Source Files\Plugins System</Filter>
+    <ClCompile Include="..\core\src\plugin_system\plugin_handle.cpp">
+      <Filter>Source Files\Plugin System</Filter>
     </ClCompile>
     <ClCompile Include="..\core\src\log_system.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\core\src\plugins_system\plugin_manager.cpp">
-      <Filter>Source Files\Plugins System</Filter>
+    <ClCompile Include="..\core\src\plugin_system\plugin_manager.cpp">
+      <Filter>Source Files\Plugin System</Filter>
     </ClCompile>
-    <ClCompile Include="..\core\src\plugins_system\plugin.cpp">
-      <Filter>Source Files\Plugins System</Filter>
+    <ClCompile Include="..\core\src\plugin_system\plugin.cpp">
+      <Filter>Source Files\Plugin System</Filter>
     </ClCompile>
     <ClCompile Include="..\core\src\tool_functions\string_tools.cpp">
       <Filter>Source Files\Tool Functions</Filter>
@@ -84,37 +84,37 @@
     <ClCompile Include="..\core\src\file_system\file_io.cpp">
       <Filter>Source Files\File System</Filter>
     </ClCompile>
-    <ClCompile Include="..\core\src\plugins_system\plugin_type\object_plugin.cpp">
-      <Filter>Source Files\Plugins System\Plugin Type</Filter>
+    <ClCompile Include="..\core\src\plugin_system\plugin_type\object_plugin.cpp">
+      <Filter>Source Files\Plugin System\Plugin Type</Filter>
     </ClCompile>
-    <ClCompile Include="..\core\src\plugins_system\host_api\host_api.cpp">
-      <Filter>Source Files\Plugins System\Host API</Filter>
+    <ClCompile Include="..\core\src\plugin_system\host_api\host_api.cpp">
+      <Filter>Source Files\Plugin System\Host API</Filter>
     </ClCompile>
-    <ClCompile Include="..\core\src\plugins_system\host_api\host_api_log.cpp">
-      <Filter>Source Files\Plugins System\Host API</Filter>
+    <ClCompile Include="..\core\src\plugin_system\host_api\host_api_log.cpp">
+      <Filter>Source Files\Plugin System\Host API</Filter>
     </ClCompile>
-    <ClCompile Include="..\core\src\plugins_system\plugin_type\object_plugin\free_object_plugin.cpp">
-      <Filter>Source Files\Plugins System\Plugin Type\Object Plugin</Filter>
+    <ClCompile Include="..\core\src\plugin_system\plugin_type\object_plugin\free_object_plugin.cpp">
+      <Filter>Source Files\Plugin System\Plugin Type\Object Plugin</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\core\include\log_system.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="..\core\include\plugins_system\plugin_handle.h">
-      <Filter>Header Files\Plugins System</Filter>
+    <ClInclude Include="..\core\include\plugin_system\plugin_handle.h">
+      <Filter>Header Files\Plugin System</Filter>
     </ClInclude>
-    <ClInclude Include="..\core\include\plugins_system\plugin_manager.h">
-      <Filter>Header Files\Plugins System</Filter>
+    <ClInclude Include="..\core\include\plugin_system\plugin_manager.h">
+      <Filter>Header Files\Plugin System</Filter>
     </ClInclude>
     <ClInclude Include="..\sdk\iplugin_object.h">
-      <Filter>Header Files\Plugins System\Plugins SDK</Filter>
+      <Filter>Header Files\Plugin System\Plugins SDK</Filter>
     </ClInclude>
     <ClInclude Include="..\sdk\iplugin_struct.h">
-      <Filter>Header Files\Plugins System\Plugins SDK</Filter>
+      <Filter>Header Files\Plugin System\Plugins SDK</Filter>
     </ClInclude>
-    <ClInclude Include="..\core\include\plugins_system\plugin.h">
-      <Filter>Header Files\Plugins System</Filter>
+    <ClInclude Include="..\core\include\plugin_system\plugin.h">
+      <Filter>Header Files\Plugin System</Filter>
     </ClInclude>
     <ClInclude Include="..\core\include\file_system\work_path.h">
       <Filter>Header Files\File System</Filter>
@@ -132,19 +132,19 @@
       <Filter>Header Files\File System</Filter>
     </ClInclude>
     <ClInclude Include="..\sdk\iplugin_function.h">
-      <Filter>Header Files\Plugins System\Plugins SDK</Filter>
+      <Filter>Header Files\Plugin System\Plugins SDK</Filter>
     </ClInclude>
-    <ClInclude Include="..\core\include\plugins_system\host_api\host_api.h">
-      <Filter>Header Files\Plugins System\Host API</Filter>
+    <ClInclude Include="..\core\include\plugin_system\host_api\host_api.h">
+      <Filter>Header Files\Plugin System\Host API</Filter>
     </ClInclude>
-    <ClInclude Include="..\core\include\plugins_system\host_api\host_api_log.h">
-      <Filter>Header Files\Plugins System\Host API</Filter>
+    <ClInclude Include="..\core\include\plugin_system\host_api\host_api_log.h">
+      <Filter>Header Files\Plugin System\Host API</Filter>
     </ClInclude>
-    <ClInclude Include="..\core\include\plugins_system\plugin_type\plugin_type.h">
-      <Filter>Header Files\Plugins System\Plugin Type</Filter>
+    <ClInclude Include="..\core\include\plugin_system\plugin_type\plugin_type.h">
+      <Filter>Header Files\Plugin System\Plugin Type</Filter>
     </ClInclude>
-    <ClInclude Include="..\core\include\plugins_system\plugin_type\object_plugin\free_plugin.h">
-      <Filter>Header Files\Plugins System\Plugin Type\Object Plugin</Filter>
+    <ClInclude Include="..\core\include\plugin_system\plugin_type\object_plugin\free_plugin.h">
+      <Filter>Header Files\Plugin System\Plugin Type\Object Plugin</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
