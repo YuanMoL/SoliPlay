@@ -2,7 +2,7 @@
 #include <string>
 #include <source_location>
 
-namespace Log {
+namespace SPLog {
 	enum class Level {
 		trace = 0,
 		debug = 1,
@@ -12,12 +12,14 @@ namespace Log {
 		fatal = 5
 	};
 
+	const std::string headLevel[] = {"[TRACE]","[DEBUG]","[INFO ]","[WARN ]","[ERROR]","[FATAL]"};
+
 	void initLogSystem(Level lv);
 
-	void trace(std::string msg, const std::source_location& location = std::source_location::current());
-	void debug(std::string msg, const std::source_location& location = std::source_location::current());
-	void info(std::string msg, const std::source_location& location = std::source_location::current());
-	void warn(std::string msg, const std::source_location& location = std::source_location::current());
-	void error(std::string msg, const std::source_location& location = std::source_location::current());
-	void fatal(std::string msg, const std::source_location& location = std::source_location::current());
+	void trace(const std::string& msg, const std::source_location& location = std::source_location::current());
+	void debug(const std::string& msg, const std::source_location& location = std::source_location::current());
+	void info(const std::string& msg, const std::source_location& location = std::source_location::current());
+	void warn(const std::string& msg, const std::source_location& location = std::source_location::current());
+	void error(const std::string& msg, const std::source_location& location = std::source_location::current());
+	void fatal(const std::string& msg, const std::source_location& location = std::source_location::current());
 }
