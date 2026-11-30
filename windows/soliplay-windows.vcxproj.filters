@@ -52,6 +52,9 @@
     <Filter Include="Source Files\Plugin System\Host API">
       <UniqueIdentifier>{a78348b8-b25d-4d91-a572-1e95864bed11}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\LLM">
+      <UniqueIdentifier>{2496ad95-6d3f-4819-9833-270160003366}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
