@@ -147,6 +147,7 @@
     <ClInclude Include="..\core\include\file_system\file_io.h" />
     <ClInclude Include="..\core\include\file_system\library.h" />
     <ClInclude Include="..\core\include\file_system\work_path.h" />
+    <ClInclude Include="..\core\include\llm\llm_client.h" />
     <ClInclude Include="..\core\include\log_system.h" />
     <ClInclude Include="..\core\include\plugin_system\host_api\host_api.h" />
     <ClInclude Include="..\core\include\plugin_system\host_api\host_api_log.h" />

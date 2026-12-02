@@ -149,5 +149,8 @@
     <ClInclude Include="..\core\include\plugin_system\plugin_type\object_plugin\free_plugin.h">
       <Filter>Header Files\Plugin System\Plugin Type\Object Plugin</Filter>
     </ClInclude>
+    <ClInclude Include="..\core\include\llm\llm_client.h">
+      <Filter>Header Files\LLM</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
