@@ -55,6 +55,9 @@
     <Filter Include="Header Files\LLM">
       <UniqueIdentifier>{2496ad95-6d3f-4819-9833-270160003366}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\LLM">
+      <UniqueIdentifier>{23b40624-a177-49c2-ab96-de47c167dc63}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -98,6 +101,9 @@
     </ClCompile>
     <ClCompile Include="..\core\src\plugin_system\plugin_type\object_plugin\free_object_plugin.cpp">
       <Filter>Source Files\Plugin System\Plugin Type\Object Plugin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\core\src\llm\llm_client.cpp">
+      <Filter>Source Files\LLM</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

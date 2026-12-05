@@ -166,6 +166,7 @@
     <ClCompile Include="..\core\src\file_system\file_io.cpp" />
     <ClCompile Include="..\core\src\file_system\library.cpp" />
     <ClCompile Include="..\core\src\file_system\work_path.cpp" />
+    <ClCompile Include="..\core\src\llm\llm_client.cpp" />
     <ClCompile Include="..\core\src\log_system.cpp" />
     <ClCompile Include="..\core\src\plugin_system\host_api\host_api.cpp" />
     <ClCompile Include="..\core\src\plugin_system\host_api\host_api_log.cpp" />
