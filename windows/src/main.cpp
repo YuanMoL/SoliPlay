@@ -8,6 +8,8 @@
 #include <plugin_system/host_api/host_api.h>
 #include <plugin_system/plugin_type/object_plugin/free_plugin.h>
 
+#include <llm/llm_client.h>
+
 void initSystem(void) {
 	SPLog::initLogSystem(SPLog::Level::trace);
 	SPFile::initWorkPath();
