@@ -4,8 +4,6 @@
 #include <log_system.h>
 
 namespace SPLLM {
-	
-
 	const std::string maskKey(const std::string& api_key) {
 		return api_key.substr(0, 7) + "****" + api_key.substr(api_key.size() - 4);
 	}

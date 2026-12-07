@@ -58,6 +58,21 @@
     <Filter Include="Source Files\LLM">
       <UniqueIdentifier>{23b40624-a177-49c2-ab96-de47c167dc63}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools">
+      <UniqueIdentifier>{efd2e21d-2b08-4d17-8d1d-e4c3f07f0d4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C">
+      <UniqueIdentifier>{3bda4fae-8a4b-40f9-83ab-1f8d8689f6da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C++">
+      <UniqueIdentifier>{20af6f1b-4a55-4ccf-9d14-56709e1a94fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C++\Soli KV">
+      <UniqueIdentifier>{488dca03-6c3e-4c23-98e8-c1a139277cf1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C\Soli KV">
+      <UniqueIdentifier>{b8768e76-f470-4028-9db7-013d8c13c268}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp">
@@ -157,6 +172,12 @@
     </ClInclude>
     <ClInclude Include="..\core\include\llm\llm_client.h">
       <Filter>Header Files\LLM</Filter>
+    </ClInclude>
+    <ClInclude Include="..\sdk\tools\cpp\soli_kv\soli_kv_basic_type.hpp">
+      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C++\Soli KV</Filter>
+    </ClInclude>
+    <ClInclude Include="..\sdk\tools\c\soli_kv\soli_kv_basic_type.h">
+      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\Soli KV</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

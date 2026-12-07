@@ -3,6 +3,9 @@
 
 #include <stdint.h>
 
+/*
+SoliPlay Host API
+*/
 typedef struct {
 	void (*trace)(const char* msg);
 	void (*debug)(const char* msg);
@@ -18,11 +21,33 @@ typedef struct {
 
 typedef uint64_t SOLI_PLUGIN_INSTANCE;
 
+/*
+SoLiPlay 插件入口函数
+SoLiPlay Plugin Entry Function
+*/
 // Object 插件入口函数
 typedef SOLI_PLUGIN_INSTANCE(*CreateInstanceFunc)(const SoliHostAPI hostAPI);
 typedef void (*DestroyInstanceFunc)(const SOLI_PLUGIN_INSTANCE instance);
 
 // Function 插件入口函数
 typedef void (*InitPluginFunc)(const SoliHostAPI hostAPI);
+
+/*
+SoliPlay KV 基础类型
+SoliPlay KV Basic Type
+*/
+enum SoliKVType {
+	SOLI_NONE = 0,
+
+	SOLI_INT = 1,
+	SOLI_FLOAT = 2,
+
+	SOLI_BOOL = 3,
+
+	SOLI_STRING = 4,
+
+	SOLI_ARRAY = 5,
+	SOLI_DICT = 6
+};
 
 #endif

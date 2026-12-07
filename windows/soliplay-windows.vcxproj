@@ -161,6 +161,8 @@
     <ClInclude Include="..\sdk\iplugin_function.h" />
     <ClInclude Include="..\sdk\iplugin_object.h" />
     <ClInclude Include="..\sdk\iplugin_struct.h" />
+    <ClInclude Include="..\sdk\tools\cpp\soli_kv\soli_kv_basic_type.hpp" />
+    <ClInclude Include="..\sdk\tools\c\soli_kv\soli_kv_basic_type.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\core\src\file_system\file_io.cpp" />
