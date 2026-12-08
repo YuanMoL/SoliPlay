@@ -36,7 +36,7 @@ typedef void (*InitPluginFunc)(const SoliHostAPI hostAPI);
 SoliPlay KV 基础类型
 SoliPlay KV Basic Type
 */
-enum SoliKVType {
+enum SoliKVTypeTag {
 	SOLI_NONE = 0,
 
 	SOLI_INT = 1,
@@ -49,5 +49,12 @@ enum SoliKVType {
 	SOLI_ARRAY = 5,
 	SOLI_DICT = 6
 };
+
+typedef uint8_t SoliKVType;
+typedef int64_t SoliINT;
+typedef double SoliFLOAT;
+typedef uint8_t SoliBOOL;
+typedef uint32_t SoliStrLen;
+typedef uint32_t SoliCSize;
 
 #endif

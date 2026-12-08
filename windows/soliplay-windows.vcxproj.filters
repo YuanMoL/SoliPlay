@@ -179,5 +179,8 @@
     <ClInclude Include="..\sdk\tools\c\soli_kv\soli_kv_basic_type.h">
       <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\Soli KV</Filter>
     </ClInclude>
+    <ClInclude Include="..\sdk\tools\c\soli_kv\soli_kv_type_operate.h">
+      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\Soli KV</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

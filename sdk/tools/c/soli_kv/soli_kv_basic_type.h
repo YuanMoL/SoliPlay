@@ -20,7 +20,7 @@ typedef struct {
 
 typedef struct {
 	uint32_t size;
-	SoliKVValue* elements;
+	SoliKVEntry* elements;
 } SoliKVArray;
 
 struct SoliKVValue {
