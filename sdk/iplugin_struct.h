@@ -33,10 +33,10 @@ typedef void (*DestroyInstanceFunc)(const SOLI_PLUGIN_INSTANCE instance);
 typedef void (*InitPluginFunc)(const SoliHostAPI hostAPI);
 
 /*
-SoliPlay KV 基础类型
-SoliPlay KV Basic Type
+SoliPlay Data 基础类型
+SoliPlay Data Basic Type
 */
-enum SoliKVTypeTag {
+enum SoliDataTypeTag {
 	SOLI_NONE = 0,
 
 	SOLI_INT = 1,
@@ -50,7 +50,7 @@ enum SoliKVTypeTag {
 	SOLI_DICT = 6
 };
 
-typedef uint8_t SoliKVType;
+typedef uint8_t SoliDataType;
 typedef int64_t SoliINT;
 typedef double SoliFLOAT;
 typedef uint8_t SoliBOOL;

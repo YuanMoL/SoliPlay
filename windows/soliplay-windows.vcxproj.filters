@@ -67,11 +67,14 @@
     <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C++">
       <UniqueIdentifier>{20af6f1b-4a55-4ccf-9d14-56709e1a94fd}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C++\Soli KV">
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C\SoliData">
+      <UniqueIdentifier>{b8768e76-f470-4028-9db7-013d8c13c268}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C++\SoliData">
       <UniqueIdentifier>{488dca03-6c3e-4c23-98e8-c1a139277cf1}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C\Soli KV">
-      <UniqueIdentifier>{b8768e76-f470-4028-9db7-013d8c13c268}</UniqueIdentifier>
+    <Filter Include="Header Files\Plugin System\Plugins SDK\Tools\C\SoliData\Internal">
+      <UniqueIdentifier>{7f1d4f67-6723-47b9-93a5-f23de69234cd}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -173,14 +176,11 @@
     <ClInclude Include="..\core\include\llm\llm_client.h">
       <Filter>Header Files\LLM</Filter>
     </ClInclude>
-    <ClInclude Include="..\sdk\tools\cpp\soli_kv\soli_kv_basic_type.hpp">
-      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C++\Soli KV</Filter>
+    <ClInclude Include="..\sdk\tools\c\solidata\internal\solidata_basic_type.h">
+      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\SoliData\Internal</Filter>
     </ClInclude>
-    <ClInclude Include="..\sdk\tools\c\soli_kv\soli_kv_basic_type.h">
-      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\Soli KV</Filter>
-    </ClInclude>
-    <ClInclude Include="..\sdk\tools\c\soli_kv\soli_kv_type_operate.h">
-      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\Soli KV</Filter>
+    <ClInclude Include="..\sdk\tools\c\solidata\internal\solidata_type_operate.h">
+      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\SoliData\Internal</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

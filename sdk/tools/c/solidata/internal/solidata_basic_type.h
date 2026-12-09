@@ -1,6 +1,6 @@
 #ifndef SOLI_KV_BASIC_TYPE_H
 #define SOLI_KV_BASIC_TYPE_H
-#include "../../../iplugin_struct.h"
+#include "../../../../iplugin_struct.h"
 
 #include <stdint.h>
 
@@ -24,7 +24,7 @@ typedef struct {
 } SoliKVArray;
 
 struct SoliKVValue {
-	SoliKVType type;
+	SoliDataType type;
 	union {
 		int64_t i;
 		double f;
