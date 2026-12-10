@@ -4,41 +4,41 @@
 
 #include <stdint.h>
 
-typedef struct SoliKVEntry SoliKVEntry;
-typedef struct SoliKVValue SoliKVValue;
+typedef struct SoliDataEntry SoliDataEntry;
+typedef struct SoliDataValue SoliDataValue;
 
 typedef struct {
 	// len 与 str 都包含 \0
 	uint32_t len;
-	char* str;
-} SoliKVStr;
+	char* chars;
+} SoliDataStr;
 
 typedef struct {
 	uint32_t size;
-	SoliKVEntry* dict;
-} SoliKVDict;
+	SoliDataEntry* elements;
+} SoliDataDict;
 
 typedef struct {
 	uint32_t size;
-	SoliKVEntry* elements;
-} SoliKVArray;
+	SoliDataValue* elements;
+} SoliDataArray;
 
-struct SoliKVValue {
+struct SoliDataValue {
 	SoliDataType type;
 	union {
 		int64_t i;
 		double f;
 		uint8_t b;
-		SoliKVStr str;
-		SoliKVArray array;
-		SoliKVDict dict;
+		SoliDataStr str;
+		SoliDataArray array;
+		SoliDataDict dict;
 	} v;
 };
 
 // 带类型的键值对
-struct SoliKVEntry {
-	SoliKVStr key;
-	SoliKVValue value;
+struct SoliDataEntry {
+	SoliDataStr key;
+	SoliDataValue value;
 };
 
 #endif

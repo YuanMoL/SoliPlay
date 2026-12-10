@@ -37,6 +37,8 @@ SoliPlay Data 基础类型
 SoliPlay Data Basic Type
 */
 enum SoliDataTypeTag {
+	SOLI_INVALID = -1,
+
 	SOLI_NONE = 0,
 
 	SOLI_INT = 1,
@@ -50,11 +52,15 @@ enum SoliDataTypeTag {
 	SOLI_DICT = 6
 };
 
+typedef uint32_t SoliDataArchVer;
+
 typedef uint8_t SoliDataType;
 typedef int64_t SoliINT;
 typedef double SoliFLOAT;
 typedef uint8_t SoliBOOL;
 typedef uint32_t SoliStrLen;
 typedef uint32_t SoliCSize;
+
+typedef uint8_t* SoliData;
 
 #endif

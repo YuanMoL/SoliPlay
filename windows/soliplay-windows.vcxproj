@@ -163,6 +163,7 @@
     <ClInclude Include="..\sdk\iplugin_struct.h" />
     <ClInclude Include="..\sdk\tools\c\solidata\internal\solidata_basic_type.h" />
     <ClInclude Include="..\sdk\tools\c\solidata\internal\solidata_type_operate.h" />
+    <ClInclude Include="..\sdk\tools\c\solidata\solidata.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="..\core\src\file_system\file_io.cpp" />

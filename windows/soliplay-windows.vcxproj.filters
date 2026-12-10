@@ -182,5 +182,8 @@
     <ClInclude Include="..\sdk\tools\c\solidata\internal\solidata_type_operate.h">
       <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\SoliData\Internal</Filter>
     </ClInclude>
+    <ClInclude Include="..\sdk\tools\c\solidata\solidata.h">
+      <Filter>Header Files\Plugin System\Plugins SDK\Tools\C\SoliData</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
