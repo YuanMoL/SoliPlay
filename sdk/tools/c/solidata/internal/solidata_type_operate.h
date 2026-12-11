@@ -19,7 +19,7 @@ static size_t readType(const uint8_t* src, SoliDataType* out) {
 }
 
 static size_t writeType(uint8_t* dst, SoliDataType type) {
-	memcpy(dst, &type, SIZE_SOLI_TYPE);
+	if (dst != NULL) memcpy(dst, &type, SIZE_SOLI_TYPE);
 	return SIZE_SOLI_TYPE;
 }
 
@@ -29,7 +29,7 @@ static size_t readINT(const uint8_t* src, SoliINT* out) {
 }
 
 static size_t writeINT(uint8_t* dst, SoliINT value) {
-	memcpy(dst, &value, SIZE_SOLI_INT);
+	if (dst != NULL) memcpy(dst, &value, SIZE_SOLI_INT);
 	return SIZE_SOLI_INT;
 }
 
@@ -39,7 +39,7 @@ static size_t readFLOAT(const uint8_t* src, SoliFLOAT* out) {
 }
 
 static size_t writeFLOAT(uint8_t* dst, SoliFLOAT value) {
-	memcpy(dst, &value, SIZE_SOLI_FLOAT);
+	if (dst != NULL) memcpy(dst, &value, SIZE_SOLI_FLOAT);
 	return SIZE_SOLI_FLOAT;
 }
 
@@ -49,7 +49,7 @@ static size_t readBOOL(const uint8_t* src, SoliBOOL* out) {
 }
 
 static size_t writeBOOL(uint8_t* dst, SoliBOOL value) {
-	memcpy(dst, &value, SIZE_SOLI_BOOL);
+	if (dst != NULL) memcpy(dst, &value, SIZE_SOLI_BOOL);
 	return SIZE_SOLI_BOOL;
 }
 
@@ -69,8 +69,8 @@ static size_t writeSTRING(uint8_t* dst, const char* srcStr, SoliStrLen len) {
 		srcStr = "\0";
 	}
 
-	memcpy(dst, &len, SIZE_SOLI_LEN);
-	memcpy(dst + SIZE_SOLI_LEN, srcStr, len);
+	if (dst != NULL) memcpy(dst, &len, SIZE_SOLI_LEN);
+	if (dst != NULL) memcpy(dst + SIZE_SOLI_LEN, srcStr, len);
 	
 
 	return SIZE_SOLI_LEN + len;
@@ -82,7 +82,7 @@ static size_t readCSIZE(const uint8_t* src, SoliCSize* out) {
 }
 
 static size_t writeCSIZE(uint8_t* dst, SoliCSize size) {
-	memcpy(dst, &size, SIZE_SOLI_SIZE);
+	if (dst != NULL) memcpy(dst, &size, SIZE_SOLI_SIZE);
 	return SIZE_SOLI_SIZE;
 }
 

@@ -93,10 +93,9 @@ SoliDataValue parseSoliData(SoliData src) {
 }
 
 size_t dumpValue(SoliData dst, SoliDataValue value) {
-	/*
-	没写完
-	*/
-	size_t offType = writeType(dst, value.type);
+	size_t tempoffType = writeType(dst, value.type);
+	size_t offType = 0;
+	if (dst != NULL) offType = tempoffType;
 
 	size_t offValue = 0;
 	switch (value.type) {
